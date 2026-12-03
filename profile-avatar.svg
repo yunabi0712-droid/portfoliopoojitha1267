@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="Developer portrait placeholder for Dasari Sai Poojitha">
+  <defs>
+    <linearGradient id="p-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#17153B"/>
+    </linearGradient>
+    <linearGradient id="p-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="p-sil" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.12"/>
+    </linearGradient>
+    <pattern id="p-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="480" height="480" rx="28" fill="url(#p-bg)"/>
+  <rect width="480" height="480" rx="28" fill="url(#p-grid)"/>
+
+  <!-- Ambient glows -->
+  <circle cx="130" cy="110" r="140" fill="#3B82F6" fill-opacity="0.16"/>
+  <circle cx="360" cy="360" r="150" fill="#A855F7" fill-opacity="0.15"/>
+
+  <!-- Outer studio ring -->
+  <circle cx="240" cy="215" r="128" fill="#0D1526" stroke="url(#p-ring)" stroke-width="3.5"/>
+  <circle cx="240" cy="215" r="116" fill="none" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="8 6"/>
+
+  <!-- Minimalist geometric portrait silhouette -->
+  <clipPath id="circle-clip">
+    <circle cx="240" cy="215" r="114"/>
+  </clipPath>
+  <g clip-path="url(#circle-clip)">
+    <circle cx="240" cy="182" r="44" fill="url(#p-sil)" stroke="#60A5FA" stroke-width="2"/>
+    <path d="M150 336 C154 268, 192 240, 240 240 C288 240, 326 268, 330 336 Z" fill="url(#p-sil)" stroke="#22D3EE" stroke-width="2"/>
+  </g>
+
+  <!-- Monogram badge -->
+  <rect x="132" y="368" width="216" height="44" rx="22" fill="#0F172A" stroke="url(#p-ring)" stroke-width="1.8"/>
+  <text x="240" y="396" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="700" fill="#E2E8F0">&lt;DSP /&gt; Python • AI/ML</text>
+
+  <!-- Subtle corner code tags -->
+  <text x="30" y="42" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" fill="#22D3EE" opacity="0.85">profile_photo</text>
+  <text x="450" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" fill="#A855F7" opacity="0.85">.svg / .jpg</text>
+</svg>

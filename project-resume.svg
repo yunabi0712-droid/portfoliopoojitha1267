@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="NLP Resume Screening System architecture diagram">
+  <defs>
+    <linearGradient id="r-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="r-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <pattern id="r-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#r-bg)"/>
+  <rect width="960" height="540" fill="url(#r-grid)"/>
+  <circle cx="200" cy="140" r="180" fill="#3B82F6" fill-opacity="0.1"/>
+  <circle cx="760" cy="400" r="190" fill="#A855F7" fill-opacity="0.12"/>
+
+  <!-- Top bar -->
+  <rect x="36" y="28" width="888" height="44" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="62" cy="50" r="6" fill="#EF4444"/>
+  <circle cx="82" cy="50" r="6" fill="#F59E0B"/>
+  <circle cx="102" cy="50" r="6" fill="#10B981"/>
+  <text x="480" y="55" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#94A3B8">app.py — NLP Resume Screening Pipeline (Flask + SQLite)</text>
+
+  <!-- Stage 1: Resume Input -->
+  <rect x="48" y="128" width="230" height="236" rx="18" fill="#0F172A" stroke="#3B82F6" stroke-width="2"/>
+  <text x="72" y="164" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="700" fill="#60A5FA">01 // INPUT</text>
+  <text x="72" y="196" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Candidate Resume</text>
+  <rect x="72" y="220" width="182" height="14" rx="7" fill="#1E293B"/>
+  <rect x="72" y="220" width="136" height="14" rx="7" fill="#3B82F6"/>
+  <rect x="72" y="250" width="182" height="14" rx="7" fill="#1E293B"/>
+  <rect x="72" y="250" width="160" height="14" rx="7" fill="#22D3EE"/>
+  <rect x="72" y="280" width="182" height="14" rx="7" fill="#1E293B"/>
+  <rect x="72" y="280" width="112" height="14" rx="7" fill="#A855F7"/>
+  <text x="72" y="336" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" fill="#94A3B8">Text Normalization</text>
+
+  <!-- Arrow 1 -->
+  <path d="M286 246 L348 246" stroke="url(#r-accent)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M338 238 L352 246 L338 254" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 2: NLP Skill Extractor -->
+  <rect x="360" y="112" width="240" height="268" rx="18" fill="#131B2E" stroke="#A855F7" stroke-width="2.2"/>
+  <text x="384" y="148" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="700" fill="#C084FC">02 // NLP ENGINE</text>
+  <text x="384" y="180" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Skill Extraction</text>
+
+  <rect x="384" y="204" width="88" height="32" rx="8" fill="#1E293B" stroke="#22D3EE" stroke-width="1.2"/>
+  <text x="428" y="225" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#67E8F9">Python</text>
+  <rect x="484" y="204" width="92" height="32" rx="8" fill="#1E293B" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="530" y="225" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#93C5FD">Flask</text>
+
+  <rect x="384" y="248" width="100" height="32" rx="8" fill="#1E293B" stroke="#A855F7" stroke-width="1.2"/>
+  <text x="434" y="269" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#E9D5FF">NLP</text>
+  <rect x="496" y="248" width="80" height="32" rx="8" fill="#1E293B" stroke="#22D3EE" stroke-width="1.2"/>
+  <text x="536" y="269" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#67E8F9">SQLite</text>
+
+  <rect x="384" y="294" width="192" height="58" rx="10" fill="#0B1120" stroke="#334155" stroke-width="1"/>
+  <text x="480" y="320" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#94A3B8">Vector Similarity</text>
+  <text x="480" y="340" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#22D3EE">Profile &lt;-&gt; Job Spec</text>
+
+  <!-- Arrow 2 -->
+  <path d="M608 246 L670 246" stroke="url(#r-accent)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M660 238 L674 246 L660 254" fill="none" stroke="#A855F7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 3: Role Match & Persistence -->
+  <rect x="682" y="128" width="230" height="236" rx="18" fill="#0F172A" stroke="#22D3EE" stroke-width="2"/>
+  <text x="706" y="164" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="700" fill="#22D3EE">03 // OUTPUT</text>
+  <text x="706" y="196" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Profile Match</text>
+
+  <rect x="706" y="220" width="182" height="44" rx="10" fill="#16213A" stroke="#22D3EE" stroke-opacity="0.45"/>
+  <text x="722" y="247" font-family="system-ui, Segoe UI, sans-serif" font-size="15" font-weight="600" fill="#F8FAFC">Skill Alignment</text>
+
+  <rect x="706" y="276" width="182" height="44" rx="10" fill="#16213A" stroke="#3B82F6" stroke-opacity="0.45"/>
+  <text x="722" y="303" font-family="system-ui, Segoe UI, sans-serif" font-size="15" font-weight="600" fill="#CBD5E1">SQLite Record Saved</text>
+
+  <!-- Footer legend -->
+  <rect x="48" y="424" width="864" height="72" rx="14" fill="#0D1424" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="76" y="466" font-family="ui-monospace, Consolas, monospace" font-size="16" fill="#CBD5E1">Vector Architecture Diagram (SVG)  •  Python  •  NLP  •  Machine Learning  •  Flask  •  SQLite</text>
+</svg>
