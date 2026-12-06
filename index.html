@@ -92,7 +92,7 @@
           <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
       </nav>
-      
+
       <div class="header-actions">
         <button
           type="button"
@@ -100,7 +100,28 @@
           id="theme-toggle"
           title="Toggle color theme"
         >
-          
+          <span class="visually-hidden theme-label-light">Switch to light theme</span>
+          <span class="visually-hidden theme-label-dark">Switch to dark theme</span>
+          <svg class="icon-sun" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+        <a href="assets/resume.pdf" download="Dasari_Sai_Poojitha_Resume.pdf" class="btn btn-sm btn-primary header-cv-btn" id="nav-download-cv">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Download CV</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
   <main id="main-content" tabindex="-1">
     <!-- ==================== HERO SECTION ==================== -->
     <section id="home" class="hero section" tabindex="-1">
@@ -140,13 +161,13 @@
               </svg>
               <span>Explore My Projects</span>
             </a>
-            <a href="assets/resume.pdf" download="resume.pdf" id="download-resume-btn" class="btn btn-secondary">
+            <a href="assets/resume.pdf" download="Dasari_Sai_Poojitha_Resume.pdf" id="download-resume-btn" class="btn btn-secondary">
               <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                 <polyline points="7 10 12 15 17 10"></polyline>
                 <line x1="12" y1="15" x2="12" y2="3"></line>
               </svg>
-              <span><a href="./resume.pdf"    class="btn btn-secondary"    download="resume.pdf">     <i class="fas fa-download"></i>     <a href="./resume.pdf"    class="btn btn-secondary"    download="resume.pdf">     <i class="fas fa-download"></i>     Download Resume </a> </a></span>
+              <span>Download Resume</span>
             </a>
             <a href="#contact" class="btn btn-ghost">
               <span>Let's Connect</span>
@@ -919,12 +940,12 @@
                     <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
                   </svg>
                 </span>
-                <div>
+                <div class="contact-detail">
                   <span class="contact-label">Email</span>
                   <a href="mailto:saipoojitha0725@gmail.com" class="contact-value">saipoojitha0725@gmail.com</a>
                 </div>
-                <button type="button" class="copy-btn" id="copy-email-btn" aria-label="Copy email address">
-                  Copy
+                <button type="button" class="copy-btn" id="copy-email-btn" aria-label="Copy email address saipoojitha0725@gmail.com">
+                  Copy Email
                 </button>
               </div>
 
@@ -934,10 +955,13 @@
                     <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
                   </svg>
                 </span>
-                <div>
+                <div class="contact-detail">
                   <span class="contact-label">Phone</span>
                   <a href="tel:+919346490578" class="contact-value">+91 9346490578</a>
                 </div>
+                <a href="tel:+919346490578" class="copy-btn call-btn" id="call-now-btn" aria-label="Call +91 9346490578">
+                  Call Now
+                </a>
               </div>
 
               <div class="contact-item">
@@ -947,7 +971,7 @@
                     <circle cx="12" cy="10" r="3"></circle>
                   </svg>
                 </span>
-                <div>
+                <div class="contact-detail">
                   <span class="contact-label">Location</span>
                   <p class="contact-value">Chennai, India</p>
                 </div>
@@ -960,11 +984,11 @@
                 Prefer sending an email directly or downloading an offline copy of my CV? Use the quick actions below.
               </p>
               <div class="contact-note-actions">
-                <a href="mailto:saipoojitha0725@gmail.com?subject=Portfolio%20Inquiry" class="btn btn-sm btn-primary">
+                <a href="mailto:saipoojitha0725@gmail.com?subject=Job%20Opportunity%20%E2%80%93%20Python%20Developer" class="btn btn-sm btn-primary" id="open-email-client-btn">
                   Open Email Client
                 </a>
-                <a href="assets/resume.pdf" download="resume.pdf" class="btn btn-sm btn-outline">
-                  <a href="./resume.pdf"    class="btn btn-secondary"    download="resume.pdf">     <i class="fas fa-download"></i>     <a href="./resume.pdf"    class="btn btn-secondary"    download="resume.pdf">     <i class="fas fa-download"></i>     Download Resume </a> </a> PDF
+                <a href="assets/resume.pdf" download="Dasari_Sai_Poojitha_Resume.pdf" class="btn btn-sm btn-outline" id="contact-download-resume-btn">
+                  Download Resume PDF
                 </a>
               </div>
             </div>
@@ -983,7 +1007,8 @@
                 maxlength="100"
                 enterkeyhint="next"
                 data-error="name-error"
-                placeholder="Your full name"
+                value="Dasari Sai Poojitha"
+                placeholder="Enter your full name"
               >
               <p id="name-error" class="error-msg">
                 <span role="img" aria-label="Error">!</span> Please enter your full name (at least 2 characters).
@@ -992,7 +1017,7 @@
 
             <div class="form-field">
               <label for="contact-email">Email Address <span class="required-mark" aria-hidden="true">*</span></label>
-              <span id="email-hint" class="field-hint">Format: you@example.com</span>
+              <span id="email-hint" class="field-hint">Your email address (e.g., recruiter@company.com)</span>
               <input
                 type="email"
                 inputmode="email"
@@ -1006,7 +1031,7 @@
                 enterkeyhint="next"
                 aria-describedby="email-hint"
                 data-error="email-error"
-                placeholder="you@example.com"
+                placeholder="recruiter@company.com"
               >
               <p id="email-error" class="error-msg">
                 <span role="img" aria-label="Error">!</span> Enter a valid email address in the format you@example.com.
@@ -1024,7 +1049,8 @@
                 maxlength="140"
                 enterkeyhint="next"
                 data-error="subject-error"
-                placeholder="Entry-level opportunity, collaboration, or inquiry"
+                value="Job Opportunity – Python Developer"
+                placeholder="Job Opportunity – Python Developer"
               >
               <p id="subject-error" class="error-msg">
                 <span role="img" aria-label="Error">!</span> Please enter a subject (at least 3 characters).
@@ -1042,7 +1068,7 @@
                 maxlength="2000"
                 enterkeyhint="done"
                 data-error="message-error"
-                placeholder="Write your message here..."
+                placeholder="Hello Dasari Sai Poojitha, I would like to connect regarding a Python / Software Developer opportunity or project collaboration..."
               ></textarea>
               <p id="message-error" class="error-msg">
                 <span role="img" aria-label="Error">!</span> Please write a message of at least 10 characters.
@@ -1051,10 +1077,10 @@
 
             <div class="form-actions">
               <button type="submit" class="btn btn-primary btn-submit" id="contact-submit-btn">
-                Send Message via Email Client
+                Send Message
               </button>
               <p class="form-disclosure">
-                Static GitHub Pages fallback: validates your message and opens your default email app addressed to <code>saipoojitha0725@gmail.com</code> (or submits directly if Formspree is configured in <code>script.js</code>).
+                Messages are sent to <code>saipoojitha0725@gmail.com</code> via your configured Formspree/FormSubmit endpoint or your default email client.
               </p>
             </div>
 
